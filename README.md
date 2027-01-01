@@ -39,3 +39,10 @@ Start when the site loads and test accounts work. Finish when every case is Pass
 ## Results
 Total: 21 | Pass: 14 | Fail: 7 | Blocked: 0
 Risk assessment: Checkout is the riskiest area: it accepts empty carts and invalid details, so more validation defects are likely there.
+## Internship
+
+This project was built during the remote [QA internship](https://www.skill-me-intern.in/internships/software-testing-qa?utm_source=github&utm_medium=readme&utm_campaign=project_readme) at [SkillMe](https://www.skill-me-intern.in/?utm_source=github&utm_medium=readme). Each weekly milestone was reviewed and approved by the SkillMe team.
+
+[![SkillMe QA internship](https://img.shields.io/static/v1?label=SkillMe&message=QA%20internship&color=4f46e5)](https://www.skill-me-intern.in/portfolio.html?student_id=4001)
+
+Verified Proof of Work: https://www.skill-me-intern.in/portfolio.html?student_id=4001
